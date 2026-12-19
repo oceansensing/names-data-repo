@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "product": "timezones",
+ "title": "The lines between the world's time zones: the edges two zones share, each with the zone on either side, in three tiers of line tiles, with each zone's labels \u2014 and the lines open under the ODbL (timezone-boundary-builder, from OpenStreetMap)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T05:27:40Z",
+ "updated": "2026-12-19T03:51:12Z",
+ "hour": "2026-12-19T03:50:35Z",
+ "modelRun": null,
+ "source": "timezone-boundary-builder 2026f, from OpenStreetMap",
+ "hours": [
+  "2026-12-19T03:50:35Z"
+ ],
+ "files": {
+  "timezone-lines.json": {
+   "bytes": 15693442
+  },
+  "timezones.json": {
+   "bytes": 58120,
+   "sha256": "0efe7b1f13e48c4cd7582cbbcbb2514a4b8eb00ac1e3df55285cefe45bddd8d1"
+  }
+ },
+ "trees": {
+  "land/timezones": "86d2638cb836"
+ }
+}
