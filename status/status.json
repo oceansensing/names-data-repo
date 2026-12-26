@@ -1,0 +1,135 @@
+{
+ "schema": 2,
+ "generated": "2026-12-26T05:27:12Z",
+ "mode": "full",
+ "run": {
+  "id": "51902715227",
+  "url": "https://github.com/oceansensing/names-data-repo/actions/runs/51902715227"
+ },
+ "schedule": {
+  "crons": [
+   "23 5 * * *"
+  ],
+  "longestGapHours": 24.0
+ },
+ "products": {
+  "names": {
+   "title": "The names of land and water and their administrative context, as label points with the zoom each is named from (Natural Earth, GeoNames, the U.S. Census Bureau, geoBoundaries)",
+   "roots": [
+    "names.json"
+   ],
+   "fate": "carried",
+   "reason": "not due: checked 53.2 h ago, runs every 720 h",
+   "checked": "2026-12-26T05:27:12Z",
+   "updated": "2026-12-24T00:13:54Z",
+   "hour": "2026-12-24T00:13:06Z",
+   "modelRun": null,
+   "source": "Natural Earth; GeoNames; geoBoundaries; U.S. Census Bureau",
+   "hours": [
+    "2026-12-24T00:13:06Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 53.24,
+   "nearestOffsetHours": 53.24
+  },
+  "borders": {
+   "title": "The districts' and counties' borders: the edges two of the named areas share, in two tiers of line tiles (geoBoundaries, the U.S. Census Bureau)",
+   "roots": [
+    "district-borders.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T05:27:12Z",
+   "updated": "2026-12-24T00:13:54Z",
+   "hour": "2026-12-24T00:09:09Z",
+   "modelRun": null,
+   "source": "geoBoundaries; U.S. Census Bureau",
+   "hours": [
+    "2026-12-24T00:09:09Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 53.3,
+   "nearestOffsetHours": 53.3
+  },
+  "areas": {
+   "title": "The named areas' outlines: each district's and county's outline with its name, its country's term for it and its state or province, in 5\u00b0 tiles (geoBoundaries, the U.S. Census Bureau)",
+   "roots": [
+    "district-areas.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T05:27:12Z",
+   "updated": "2026-12-24T00:13:54Z",
+   "hour": "2026-12-24T00:09:09Z",
+   "modelRun": null,
+   "source": "geoBoundaries; U.S. Census Bureau",
+   "hours": [
+    "2026-12-24T00:09:09Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 53.3,
+   "nearestOffsetHours": 53.3
+  },
+  "eez": {
+   "title": "The EEZ boundaries: every line of the Maritime Boundaries Geodatabase, each classed by its type, in three tiers of line tiles (Flanders Marine Institute, MarineRegions.org)",
+   "roots": [
+    "eez-boundaries.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T05:27:12Z",
+   "updated": "2026-12-14T02:28:44Z",
+   "hour": "2026-12-14T02:24:57Z",
+   "modelRun": null,
+   "source": "Flanders Marine Institute, Maritime Boundaries Geodatabase",
+   "hours": [
+    "2026-12-14T02:24:57Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 291.04,
+   "nearestOffsetHours": 291.04
+  },
+  "timezones": {
+   "title": "The lines between the world's time zones: the edges two zones share, each with the zone on either side, in three tiers of line tiles, with each zone's labels \u2014 and the lines open under the ODbL (timezone-boundary-builder, from OpenStreetMap)",
+   "roots": [
+    "timezones.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T05:27:12Z",
+   "updated": "2026-12-19T03:51:12Z",
+   "hour": "2026-12-19T03:50:35Z",
+   "modelRun": null,
+   "source": "timezone-boundary-builder 2026f, from OpenStreetMap",
+   "hours": [
+    "2026-12-19T03:50:35Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 169.61,
+   "nearestOffsetHours": 169.61
+  },
+  "zones": {
+   "title": "The National Weather Service's zones as the alerts name them: the public forecast, coastal and offshore marine zones, the counties and the fire weather zones, each set's shared borders simplified once (NOAA's National Weather Service)",
+   "roots": [
+    "nws-zones.json"
+   ],
+   "fate": "carried",
+   "reason": "not due: checked 123.6 h ago, runs every 168 h",
+   "checked": "2026-12-26T05:27:12Z",
+   "updated": "2026-12-21T01:53:14Z",
+   "hour": null,
+   "modelRun": null,
+   "source": null,
+   "hours": [],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": null,
+   "nearestOffsetHours": null
+  }
+ }
+}

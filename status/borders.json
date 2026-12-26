@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "borders",
+ "title": "The districts' and counties' borders: the edges two of the named areas share, in two tiers of line tiles (geoBoundaries, the U.S. Census Bureau)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T05:27:12Z",
+ "began": "2026-12-26T05:26:54Z",
+ "updated": "2026-12-24T00:13:54Z",
+ "hour": "2026-12-24T00:09:09Z",
+ "modelRun": null,
+ "source": "geoBoundaries; U.S. Census Bureau",
+ "hours": [
+  "2026-12-24T00:09:09Z"
+ ],
+ "files": {
+  "district-borders.json": {
+   "bytes": 45608,
+   "sha256": "20a6c4bdf5d54f03a6419a480795c13af2e821f06b4b4861cf2f86d8cbee11c4"
+  }
+ },
+ "trees": {
+  "land/district-borders": "d257920b362e"
+ }
+}

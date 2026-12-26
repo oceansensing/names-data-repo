@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "generated": "2026-12-26T05:27:12Z",
+ "mode": "full",
+ "fates": {
+  "names": "carried",
+  "borders": "fresh",
+  "areas": "fresh",
+  "eez": "fresh",
+  "timezones": "fresh",
+  "zones": "carried"
+ },
+ "reasons": {
+  "names": "not due: checked 53.2 h ago, runs every 720 h",
+  "zones": "not due: checked 123.6 h ago, runs every 168 h"
+ },
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {}
+}

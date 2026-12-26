@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "product": "zones",
+ "title": "The National Weather Service's zones as the alerts name them: the public forecast, coastal and offshore marine zones, the counties and the fire weather zones, each set's shared borders simplified once (NOAA's National Weather Service)",
+ "fate": "carried",
+ "reason": "not due: checked 123.6 h ago, runs every 168 h",
+ "checked": "2026-12-21T01:53:14Z",
+ "began": null,
+ "updated": "2026-12-21T01:53:14Z",
+ "hour": null,
+ "modelRun": null,
+ "source": null,
+ "hours": [],
+ "files": {
+  "nws-zones-county.json": {
+   "bytes": 4317365
+  },
+  "nws-zones-fire.json": {
+   "bytes": 5372889
+  },
+  "nws-zones-forecast.json": {
+   "bytes": 8733045
+  },
+  "nws-zones.json": {
+   "bytes": 869,
+   "sha256": "2f23f76429851eda10c4dc8681ff4e27ef4bea6ee8550dee9e5dd3207d04e11f"
+  }
+ }
+}
