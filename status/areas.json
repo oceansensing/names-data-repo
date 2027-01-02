@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "areas",
+ "title": "The named areas' outlines: each district's and county's outline with its name, its country's term for it and its state or province, in 5\u00b0 tiles (geoBoundaries, the U.S. Census Bureau)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T13:18:09Z",
+ "began": "2027-01-02T13:15:40Z",
+ "updated": "2027-01-02T13:18:09Z",
+ "hour": "2027-01-02T13:15:40Z",
+ "modelRun": null,
+ "source": "geoBoundaries; U.S. Census Bureau",
+ "hours": [
+  "2027-01-02T13:15:40Z"
+ ],
+ "files": {
+  "district-areas.json": {
+   "bytes": 54063,
+   "sha256": "ac2583bbd61b424008bb6cc4a4e1934b7c139446a0faf9dc80c8adcb434a120e"
+  }
+ },
+ "trees": {
+  "land/district-areas": "2d3c4a77ec2c"
+ }
+}

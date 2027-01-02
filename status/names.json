@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "product": "names",
+ "title": "The names of land and water and their administrative context, as label points with the zoom each is named from (Natural Earth, GeoNames, the U.S. Census Bureau, geoBoundaries)",
+ "fate": "carried",
+ "reason": "not due: checked 0.2 h ago, runs every 720 h",
+ "checked": "2027-01-02T13:03:51Z",
+ "began": "2027-01-02T12:57:01Z",
+ "updated": "2027-01-02T13:03:51Z",
+ "hour": "2027-01-02T12:59:10Z",
+ "modelRun": null,
+ "source": "Natural Earth; GeoNames; geoBoundaries; U.S. Census Bureau",
+ "hours": [
+  "2027-01-02T12:59:10Z"
+ ],
+ "files": {
+  "names.json": {
+   "bytes": 6006694,
+   "sha256": "06a069d221f81ddf04feef27b2508fceb65e1b30b94ca4312feda7b2391f1c82"
+  }
+ }
+}

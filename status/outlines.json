@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "outlines",
+ "title": "Whole outlines of the places a search can name: the world's states and provinces, the named districts, and the United States' counties, cities, towns and census-designated places, each found by a list under a point (Natural Earth, the U.S. Census Bureau, geoBoundaries)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T13:18:09Z",
+ "began": "2027-01-02T13:17:37Z",
+ "updated": "2027-01-02T13:03:51Z",
+ "hour": "2027-01-02T13:00:49Z",
+ "modelRun": null,
+ "source": "Natural Earth; U.S. Census Bureau; geoBoundaries",
+ "hours": [
+  "2027-01-02T13:00:49Z"
+ ],
+ "files": {
+  "place-outlines.json": {
+   "bytes": 52188,
+   "sha256": "8aac86dd51b41bf9be7d40bc4640fbaff642163a95754bcfc4a3a1fba044d57d"
+  }
+ },
+ "trees": {
+  "land/place-outlines": "5bfa32db28ab"
+ }
+}
